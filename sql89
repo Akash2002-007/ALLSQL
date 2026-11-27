@@ -1,0 +1,15 @@
+
+SQL> select deptno,count(*) from emp group  by deptno having count(*)>1;
+
+    DEPTNO   COUNT(*)
+---------- ----------
+        20          5
+        30          6
+        10          3
+
+SQL> select ename from emp where ename like 'A%';
+
+ENAME
+----------
+ALLEN
+ADAMS
