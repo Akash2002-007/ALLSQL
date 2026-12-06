@@ -1,0 +1,35 @@
+
+SQL> select*from t99;
+
+       TID TNAME          DEPTNO
+---------- ---------- ----------
+         1 A                  10
+         2 B                  20
+         3 C                  30
+         4 D                  40
+
+SQL> select sysdate from dual;
+
+SYSDATE
+---------
+06-DEC-26
+
+SQL> Alter table dept add email varchar2(10);
+
+Table altered.
+
+SQL> select*from dept;
+
+    DEPTNO DNAME          LOC           DSTATE     EMAIL
+---------- -------------- ------------- ---------- ----------
+        10 ACCOUNTING     NEW YORK
+        20 RESEARCH       DALLAS
+        30 SALES          CHICAGO
+        40 OPERATIONS     BOSTON
+
+SQL> select ename,sal from emp where substr(ename,1,1) IN('A','E','I','O','U');
+
+ENAME             SAL
+---------- ----------
+ALLEN          2323.2
+ADAMS           89000
